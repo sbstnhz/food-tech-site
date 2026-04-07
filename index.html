@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Food Technology is Changing Culture</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; background-color: #0f172a; color: #e2e8f0; scroll-behavior: smooth;}
+    header {background: linear-gradient(135deg, #1e293b, #0f172a); padding: 100px 20px; text-align: center; animation: fadeIn 1.5s ease-in;}
+    header h1 {font-size: 3em; margin-bottom: 10px;}
+    header p {font-size: 1.3em; opacity: 0.85;}
+    nav {display: flex; justify-content: center; gap: 25px; background-color: #020617; padding: 14px; position: sticky; top: 0; z-index: 10;}
+    nav a {color: #38bdf8; text-decoration: none; font-weight: bold;}
+    nav a:hover {text-decoration: underline;}
+    section {padding: 70px 20px; max-width: 900px; margin: auto;}
+    h2 {color: #38bdf8; font-size: 2em;}
+    .card {background-color: #1e293b; padding: 25px; margin: 25px 0; border-radius: 16px; box-shadow: 0 6px 25px rgba(0,0,0,0.4);}
+    .highlight {color: #facc15; font-weight: bold;}
+    .stat {font-size: 1.4em; margin-top: 10px;}
+    img {width: 100%; border-radius: 12px; margin-top: 15px;}
+    button {background-color: #38bdf8; border: none; padding: 12px 20px; border-radius: 10px; font-weight: bold; cursor: pointer; margin-top: 15px;}
+    button:hover {background-color: #0ea5e9;}
+    footer {text-align: center; padding: 25px; background-color: #020617; font-size: 0.9em; opacity: 0.7;}
+    @keyframes fadeIn {from {opacity: 0;} to {opacity: 1;}}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>How Food Technology is Changing Culture</h1>
+  <p>Would you trust an algorithm to decide what you eat?</p>
+</header>
+
+<nav>
+  <a href="#issue">The Issue</a>
+  <a href="#health">Health</a>
+  <a href="#authenticity">Authenticity</a>
+  <a href="#identity">Identity</a>
+  <a href="#interactive">Your Opinion</a>
+  <a href="#sources">Sources</a>
+</nav>
+
+<section id="issue">
+  <h2>The Issue</h2>
+  <div class="card">
+    <p><span class="highlight">Food is culture.</span> It represents tradition, identity, and shared experiences.</p>
+    <p>Technology is rapidly changing how we understand food through apps, AI, and lab-grown products.</p>
+    <p class="stat">⚡ Millions now rely on apps to guide their eating habits.</p>
+    <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352" alt="food technology">
+  </div>
+</section>
+
+<section id="health">
+  <h2>Redefining Health</h2>
+  <div class="card">
+    <p>Health is now <span class="highlight">data-driven</span> instead of tradition-based.</p>
+    <p>Apps track calories and nutrients, shaping how people think about food.</p>
+    <img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b" alt="health app">
+  </div>
+</section>
+
+<section id="authenticity">
+  <h2>Challenging Authenticity</h2>
+  <div class="card">
+    <p>Lab-grown foods and global recipes blur what “real” food means.</p>
+    <p>This creates innovation but risks losing <span class="highlight">cultural traditions</span>.</p>
+    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d" alt="lab food">
+  </div>
+</section>
+
+<section id="identity">
+  <h2>Shaping Identity</h2>
+  <div class="card">
+    <p>Food is now <span class="highlight">self-expression</span>.</p>
+    <p>Diets reflect values but are influenced by algorithms and trends.</p>
+    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd" alt="food identity">
+  </div>
+</section>
+
+<section id="interactive">
+  <h2>Your Opinion</h2>
+  <div class="card">
+    <p><strong>Would you trust technology to control your food choices?</strong></p>
+    <button onclick="showResponse('yes')">Yes</button>
+    <button onclick="showResponse('no')">No</button>
+    <p id="response" style="margin-top:15px;"></p>
+  </div>
+</section>
+
+<section id="sources">
+  <h2>Sources</h2>
+  <div class="card">
+    <p>Asseng et al. (2021)</p>
+    <p>Belasco (2008)</p>
+    <p>Bourdieu (1984)</p>
+    <p>Fischler (1988)</p>
+    <p>Guthman (2008)</p>
+    <p>Hartley et al. (2021)</p>
+    <p>Rai (2025)</p>
+    <p>Šostar et al. (2025)</p>
+    <p>Sexton et al. (2019)</p>
+  </div>
+</section>
+
+<footer>
+  <p>Knowledge Mobilization Project | Sebastian Hernandez</p>
+</footer>
+
+<script>
+function showResponse(answer) {
+  const response = document.getElementById('response');
+  if(answer === 'yes') {
+    response.innerText = 'You value innovation — but what cultural meaning might be lost?';
+  } else {
+    response.innerText = 'You value tradition — but can technology still improve food systems?';
+  }
+}
+</script>
+
+</body>
+</html>
